@@ -12,6 +12,7 @@ Digital trust, payment security, fraud prevention, identity and AI governance.
 | GSDD | Governed specification-driven development | [Repository](https://github.com/tk6209/GSDD) |
 | Agentic Trust | Conceptual reference for autonomous commerce and delegated authority | [Repository](https://github.com/tk6209/agentic-trust) |
 | Confiança Invisível | Writing and education on digital trust | [Website](https://confiancainvisivel.com.br/) |
+| Payment Labs | Offline educational diagrams and exercises for 3-D Secure and network tokenization | [Repository](https://github.com/tk6209/payment-labs) |
 
 ## Website
 
