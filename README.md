@@ -14,6 +14,15 @@ Digital trust, payment security, fraud prevention, identity and AI governance.
 | Confiança Invisível | Writing and education on digital trust | [Website](https://confiancainvisivel.com.br/) |
 | Payment Labs | Offline educational diagrams and exercises for 3-D Secure and network tokenization | [Repository](https://github.com/tk6209/payment-labs) |
 
+### Payment Labs — educational diagrams
+
+| Lab | What to trace / O que acompanhar |
+| --- | --- |
+| [3-D Secure](https://github.com/tk6209/payment-labs/blob/main/diagrams/3ds.md) | Follow the cardholder, merchant, 3DS Server, Directory Server and issuer ACS. Compare frictionless and challenge. / Acompanhe titular, lojista, servidor 3DS, Directory Server e ACS do emissor. Compare sem fricção e com desafio. |
+| [Tokenization](https://github.com/tk6209/payment-labs/blob/main/diagrams/tokenization.md) | Compare the illustrative approve, verify and decline paths; then distinguish the token cryptogram from cardholder authentication and issuer authorization. / Compare prosseguir, verificar e recusar; diferencie criptograma, autenticação do titular e autorização do emissor. |
+
+All scenarios are fictional, educational conceptual models, not protocol implementations, network rules or certification.
+
 ## Website
 
 This repository contains a dependency-free static website in `index.html`. Open it locally in a browser. For GitHub Pages, select **Settings → Pages → Deploy from a branch → main → / (root) → Save**.
